@@ -1,0 +1,33 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+backups/
+data/
+
+# Logs
+*.log
+logs/
